@@ -36,4 +36,4 @@
 
 ---
 
-`[Status: Active | [postsonde.github.io](postsonde.github.io) | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
+`[Status: Active | **[postsonde.github.io](postsonde.github.io)** | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
