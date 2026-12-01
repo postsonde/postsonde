@@ -36,4 +36,4 @@
 
 ---
 
-`[Status: Active | Host: postsonde | Web: postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
+`[Status: Active | Host: postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
