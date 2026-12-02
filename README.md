@@ -21,7 +21,7 @@
 
 ---
 
-### 🐚 DIRECTORY // BASH LAUNCHERS & CONKY ![Shell](https://img.shields.io/badge/Shell-4EAA25)![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white
+### 🐚 DIRECTORY // BASH LAUNCHERS & CONKY [![Shell: Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)](#)
 
 * `L [Bash]` **[newsboat-banner](https://github.com/postsonde/newsboat-banner)** — ANSI Rainbow ASCII launcher for `newsboat`
 * `L [Bash]` **[ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** — Pastel ASCII launcher for `ytfzf`
@@ -32,7 +32,7 @@
 ### 🎲 DIRECTORY // [![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#)
 
 * `L 
-![3D Theme](https://img.shields.io/badge/3D-Theme-5E5086)` **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  board theme for GNU Backgammon
+[![3D Theme](https://img.shields.io/badge/3D-Theme-5E5086)` **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  board theme for GNU Backgammon
 * `L [![2D Theme](https://img.shields.io/badge/2D-Theme-5E5086)` **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — ![2D](https://img.shields.io/badge/2D-5E5086) Modern color scheme for GNU Backgammon
 
 
