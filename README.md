@@ -12,7 +12,7 @@
 
 
 ### 📂 DIRECTORY // PYTHON ![TUI](https://img.shields.io/badge/TUI-000000)![PyPI](https://img.shields.io/badge/PyPI-000000)
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[asma-tui](https://github.com/postsonde/asma-tui/)** [![PyPI version](https://img.shields.io/pypi/v/asma-tui.svg)](https://pypi.org/project/asma-tui/) — Learn the 99 Properties of Allah (`$ pipx install asma-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[asma-tui](https://github.com/postsonde/asma-tui/)** [![PyPI](https://img.shields.io/pypi/v/asma-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/asma-tui/) — Learn the 99 Properties of Allah (`$ pipx install asma-tui`)
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[salah-tui](https://github.com/postsonde/salah-tui)** [![PyPI version](https://img.shields.io/pypi/v/salah-tui.svg)](https://pypi.org/project/salah-tui/)— Islamic prayer times & sun tracking (`$ pipx install salah-tui`)
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[quran-tui](https://github.com/postsonde/quran-tui)** [![PyPI version](https://img.shields.io/pypi/v/quran-tui.svg)](https://pypi.org/project/quran-tui/)— Holy Quran study & translations (`$ pipx install quran-tui`)
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[hijri-tui](https://github.com/postsonde/hijri-tui)** [![PyPI version](https://img.shields.io/pypi/v/hijri-tui.svg)](https://pypi.org/project/hijri-tui/) — Hijri calendar & lunar phases (`$ pipx install hijri-tui`)
