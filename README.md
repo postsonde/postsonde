@@ -11,13 +11,13 @@
 </p>
 
 
-### 📂 DIRECTORY // PYTHON TUIs ![PyPI](https://img.shields.io/badge/PyPI-5E5086)
-* `L [TUI]` **[asma-tui](https://github.com/postsonde/asma-tui/)** [![PyPI version](https://img.shields.io/pypi/v/asma-tui.svg)](https://pypi.org/project/asma-tui/) — Learn the 99 Properties of Allah (`$ pipx install asma-tui`)
-* `L [TUI]` **[salah-tui](https://github.com/postsonde/salah-tui)** [![PyPI version](https://img.shields.io/pypi/v/salah-tui.svg)](https://pypi.org/project/salah-tui/)— Islamic prayer times & sun tracking (`$ pipx install salah-tui`)
-* `L [TUI]` **[quran-tui](https://github.com/postsonde/quran-tui)** [![PyPI version](https://img.shields.io/pypi/v/quran-tui.svg)](https://pypi.org/project/quran-tui/)— Holy Quran study & translations (`$ pipx install quran-tui`)
-* `L [TUI]` **[hijri-tui](https://github.com/postsonde/hijri-tui)** [![PyPI version](https://img.shields.io/pypi/v/hijri-tui.svg)](https://pypi.org/project/hijri-tui/) — Hijri calendar & lunar phases (`$ pipx install hijri-tui`)
-* `L [TUI]` **[zazen-tui](https://github.com/postsonde/zazen-tui)** [![PyPI version](https://img.shields.io/pypi/v/zazen-tui.svg)](https://pypi.org/project/zazen-tui/) — Minimalist Zazen meditation TUI (`$ pipx install zazen-tui`)
-* `L [TUI]` **[goabase-tui](https://github.com/postsonde/goabase-tui)** [![PyPI version](https://img.shields.io/pypi/v/goabase-tui.svg)](https://pypi.org/project/goabase-tui/) — Goa & Psytrance parties browser (`$ pipx install goabase-tui`)
+### 📂 DIRECTORY // PYTHON ![TUI](https://img.shields.io/badge/TUI-000000)![PyPI](https://img.shields.io/badge/PyPI-000000)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[asma-tui](https://github.com/postsonde/asma-tui/)** [![PyPI version](https://img.shields.io/pypi/v/asma-tui.svg)](https://pypi.org/project/asma-tui/) — Learn the 99 Properties of Allah (`$ pipx install asma-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[salah-tui](https://github.com/postsonde/salah-tui)** [![PyPI version](https://img.shields.io/pypi/v/salah-tui.svg)](https://pypi.org/project/salah-tui/)— Islamic prayer times & sun tracking (`$ pipx install salah-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[quran-tui](https://github.com/postsonde/quran-tui)** [![PyPI version](https://img.shields.io/pypi/v/quran-tui.svg)](https://pypi.org/project/quran-tui/)— Holy Quran study & translations (`$ pipx install quran-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[hijri-tui](https://github.com/postsonde/hijri-tui)** [![PyPI version](https://img.shields.io/pypi/v/hijri-tui.svg)](https://pypi.org/project/hijri-tui/) — Hijri calendar & lunar phases (`$ pipx install hijri-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[zazen-tui](https://github.com/postsonde/zazen-tui)** [![PyPI version](https://img.shields.io/pypi/v/zazen-tui.svg)](https://pypi.org/project/zazen-tui/) — Minimalist Zazen meditation TUI (`$ pipx install zazen-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[goabase-tui](https://github.com/postsonde/goabase-tui)** [![PyPI version](https://img.shields.io/pypi/v/goabase-tui.svg)](https://pypi.org/project/goabase-tui/) — Goa & Psytrance parties browser (`$ pipx install goabase-tui`)
 ![TUI](https://img.shields.io/badge/TUI-1E90FF)
 ---
 
@@ -29,17 +29,17 @@
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white)
 ---
 
-### 🎲 DIRECTORY // GNU BACKGAMMON ![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#)
+### 🎲 DIRECTORY // GNU BACKGAMMON
 
-* `L` ![3D Theme](https://img.shields.io/badge/3D-Theme-5E5086) **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  board theme for GNU Backgammon
-* `L` ![2D Theme](https://img.shields.io/badge/2D-Theme-5E5086) **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — Modern color scheme for GNU Backgammon
+* `L` ![3D%20Theme](https://img.shields.io/badge/3D%20Theme-000000) **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  board theme for ![GNU%20Backgammon](https://img.shields.io/badge/GNU%20Backgammon-000000)
+* `L` ![2D%20Theme](https://img.shields.io/badge/2D%20Theme-000000) **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — Modern color scheme for ![GNU%20Backgammon](https://img.shields.io/badge/GNU%20Backgammon-000000)
 
 
-![TUI](https://img.shields.io/badge/TUI-000000)
-![2D%20Theme](https://img.shields.io/badge/2D%20Theme-000000)
-![3D%20Theme](https://img.shields.io/badge/3D%20Theme-000000)
-![PyPI](https://img.shields.io/badge/PyPI-000000)
-![GNU%20Backgammon](https://img.shields.io/badge/GNU%20Backgammon-000000)
+
+
+
+
+
 
 ---
 
