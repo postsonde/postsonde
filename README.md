@@ -32,7 +32,7 @@
 ### 🎲 DIRECTORY // GNU BACKGAMMON THEMES
 
 * `L [3D Theme]` **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)** — 3D board theme for GNU Backgammon
-* `L [2D Theme]` **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)** — Modern color scheme for GNU Backgammon
+* `L [2D Theme]` **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)** [![Shell: Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)](#)— Modern color scheme for GNU Backgammon
 
 ---
 
