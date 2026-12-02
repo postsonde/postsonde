@@ -18,7 +18,7 @@
 * `L [TUI]` **[hijri-tui](https://github.com/postsonde/hijri-tui)** [![PyPI version](https://img.shields.io/pypi/v/hijri-tui.svg)](https://pypi.org/project/hijri-tui/) — Hijri calendar & lunar phases (`$ pipx install hijri-tui`)
 * `L [TUI]` **[zazen-tui](https://github.com/postsonde/zazen-tui)** [![PyPI version](https://img.shields.io/pypi/v/zazen-tui.svg)](https://pypi.org/project/zazen-tui/) — Minimalist Zazen meditation TUI (`$ pipx install zazen-tui`)
 * `L [TUI]` **[goabase-tui](https://github.com/postsonde/goabase-tui)** [![PyPI version](https://img.shields.io/pypi/v/goabase-tui.svg)](https://pypi.org/project/goabase-tui/) — Goa & Psytrance parties browser (`$ pipx install goabase-tui`)
-
+![TUI](https://img.shields.io/badge/TUI-1E90FF)
 ---
 
 ### 🐚 DIRECTORY // BASH LAUNCHERS & CONKY [![Shell: Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)](#)
@@ -26,10 +26,10 @@
 * `L [Bash]` **[newsboat-banner](https://github.com/postsonde/newsboat-banner)** — ANSI Rainbow ASCII launcher for `newsboat`
 * `L [Bash]` **[ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** — Pastel ASCII launcher for `ytfzf`
 * `L [Theme]` **[conky-all-in-one-dracula-theme](https://github.com/postsonde/conky-all-in-one-dracula-theme)** — Dual-widget Conky setup in Dracula colors
-
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white)
 ---
 
-### 🎲 DIRECTORY // GNUBG ![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#)
+### 🎲 DIRECTORY // GNU BACKGAMMON ![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#)
 
 * `L` ![3D Theme](https://img.shields.io/badge/3D-Theme-5E5086) **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  board theme for GNU Backgammon
 * `L` ![2D Theme](https://img.shields.io/badge/2D-Theme-5E5086) **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — Modern color scheme for GNU Backgammon
