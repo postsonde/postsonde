@@ -38,14 +38,14 @@
 
 
 
-
+![All Lights returned](https://img.shields.io/badge/All%20Lights%20returned-000000)
 
 
 ---
 
 ## 📄 License
 
-**GNU General Public License** [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE) **🄯 All Lights returned** [postsonde](https://postsonde.github.io)
+**GNU General Public License** [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE) **🄯** ![All Lights returned](https://img.shields.io/badge/All%20Lights%20returned-000000) [postsonde](https://postsonde.github.io)
 
 ---
 
