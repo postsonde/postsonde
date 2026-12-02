@@ -29,10 +29,19 @@
 
 ---
 
-### 🎲 DIRECTORY // GNU BACKGAMMON [![GNU Backgammon](https://img.shields.io/badge/Game-GNU%20Backgammon-8A2BE2)](#)
+### 🎲 DIRECTORY // GNU BACKGAMMON 
 
 * `L [3D Theme]` **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)** [![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#) — 3D board theme for GNU Backgammon
 * `L [2D Theme]` **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)** [![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#) — Modern color scheme for GNU Backgammon
+
+[![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#)
+
+[![GNU Backgammon](https://img.shields.io/badge/GNU%20Backgammon-GNUbg-5E5086)](#)
+
+[![GNUbg](https://img.shields.io/badge/GNUbg-Backgammon-5E5086)](#)
+
+[![Backgammon](https://img.shields.io/badge/Backgammon-GNU-5E5086)](#)
+
 
 ---
 
