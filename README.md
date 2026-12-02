@@ -29,7 +29,7 @@
 ![Dracula Theme](https://img.shields.io/badge/Dracula-Theme-282A36?labelColor=44475A)
 ---
 
-### 🎲 DIRECTORY // GNU BACKGAMMON ![Backgammon Würfel](https://img.shields.io/badge/%F0%9F%8E%B2-Backgammon-282A36?labelColor=44475A)![Backgammon Würfel](https://img.shields.io/badge/%F0%9F%8E%B2-Backgammon-282A36?labelColor=44475A)
+### 🎲 DIRECTORY // GNU BACKGAMMON![GNU Würfel Backgammon](https://img.shields.io/badge/GNU-%F0%9F%8E%B2_Backgammon-000000)
 
 * `L` ![3D%20Theme](https://img.shields.io/badge/3D%20Theme-000000) **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  board theme for ![GNU%20Backgammon](https://img.shields.io/badge/GNU%20Backgammon-000000)
 * `L` ![2D%20Theme](https://img.shields.io/badge/2D%20Theme-000000) **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — Modern color scheme for ![GNU%20Backgammon](https://img.shields.io/badge/GNU%20Backgammon-000000)
