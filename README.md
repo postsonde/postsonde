@@ -11,7 +11,7 @@
 </p>
 
 
-### 📂 DIRECTORY // PYTHON TUIs (PyPI)
+### 📂 DIRECTORY // PYTHON TUIs ![PyPI](https://img.shields.io/badge/PyPI-5E5086)
 * `L [TUI]` **[asma-tui](https://github.com/postsonde/asma-tui/)** [![PyPI version](https://img.shields.io/pypi/v/asma-tui.svg)](https://pypi.org/project/asma-tui/) — Learn the 99 Properties of Allah (`$ pipx install asma-tui`)
 * `L [TUI]` **[salah-tui](https://github.com/postsonde/salah-tui)** [![PyPI version](https://img.shields.io/pypi/v/salah-tui.svg)](https://pypi.org/project/salah-tui/)— Islamic prayer times & sun tracking (`$ pipx install salah-tui`)
 * `L [TUI]` **[quran-tui](https://github.com/postsonde/quran-tui)** [![PyPI version](https://img.shields.io/pypi/v/quran-tui.svg)](https://pypi.org/project/quran-tui/)— Holy Quran study & translations (`$ pipx install quran-tui`)
@@ -21,7 +21,7 @@
 
 ---
 
-### 🐚 DIRECTORY // BASH LAUNCHERS & CONKY
+### 🐚 DIRECTORY // BASH LAUNCHERS & CONKY ![Shell](https://img.shields.io/badge/Shell-4EAA25)![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white
 
 * `L [Bash]` **[newsboat-banner](https://github.com/postsonde/newsboat-banner)** — ANSI Rainbow ASCII launcher for `newsboat`
 * `L [Bash]` **[ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** — Pastel ASCII launcher for `ytfzf`
@@ -31,10 +31,11 @@
 
 ### 🎲 DIRECTORY // [![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#)
 
-* `L [3D Theme]` **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  — ![3D](https://img.shields.io/badge/3D-5E5086) board theme for GNU Backgammon
-* `L [2D Theme]` **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — ![2D](https://img.shields.io/badge/2D-5E5086) Modern color scheme for GNU Backgammon
+* `L 
+![3D Theme](https://img.shields.io/badge/3D-Theme-5E5086)` **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  board theme for GNU Backgammon
+* `L [![2D Theme](https://img.shields.io/badge/2D-Theme-5E5086)` **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — ![2D](https://img.shields.io/badge/2D-5E5086) Modern color scheme for GNU Backgammon
 
-[![GNU Backgammon](https://img.shields.io/badge/GNU-Backgammon-5E5086)](#)
+
 
 
 ---
