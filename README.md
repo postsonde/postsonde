@@ -21,7 +21,7 @@
 
 ---
 
-### 🐚 DIRECTORY // BASH LAUNCHERS & CONKY [![Shell: Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)](#)
+### 🐚 DIRECTORY // BASH LAUNCHERS & CONKY ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white)
 
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) **[newsboat-banner](https://github.com/postsonde/newsboat-banner)** — ANSI Rainbow ASCII launcher for `newsboat`
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) **[ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** — Pastel ASCII launcher for `ytfzf`
