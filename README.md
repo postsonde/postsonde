@@ -45,7 +45,7 @@
 
 ## 📄 License
 
-**GNU General Public License v3.0** [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE) **🄯 All Lights returned** [postsonde](https://postsonde.github.io)
+**GNU General Public License** [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE) **🄯 All Lights returned** [postsonde](https://postsonde.github.io)
 
 ---
 
