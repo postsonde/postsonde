@@ -26,7 +26,7 @@
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) **[newsboat-banner](https://github.com/postsonde/newsboat-banner)** — ANSI Rainbow ASCII launcher for `newsboat`
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) **[ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** — Pastel ASCII launcher for `ytfzf`
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) **[conky-all-in-one-dracula-theme](https://github.com/postsonde/conky-all-in-one-dracula-theme)** — Dual-widget Conky setup in Dracula colors
-![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white)
+![Dracula Theme](https://img.shields.io/badge/Dracula-Theme-282A36?labelColor=44475A)
 ---
 
 ### 🎲 DIRECTORY // GNU BACKGAMMON
