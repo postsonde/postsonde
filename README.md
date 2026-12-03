@@ -14,7 +14,7 @@
 
 ---
 
-<p align="center">⚡term-⇄-link ▸ 🔮</p>
+<p align="center">**[⚡term-⇄-link▸ 🔮](https://github.com/postsonde/term-link/)**</p>
 <p align="center">
   <img src="term-link.gif" alt="⚡term-⇄-link▸ Demo" width="85%" />
 </p>
@@ -22,21 +22,21 @@
 
 ---
 
-<p align="center">🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle</p>
+<p align="center">**[🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle](https://github.com/postsonde/gnubg-3D-dark-theme-bundle)**</p>
 <p align="center">
   <img src="preview-3d.gif" alt="GNU-Backgammon Beautiful Dark Theme Bundle Demo" width="85%" />
 </p>
 
 ---
 
-<p align="center">🛰️ Postsonde· 📡 Conky 📊</p>
+<p align="center">**[🛰️ postsonde· 📡 conky 📊](https://github.com/postsonde/postsonde-conky)**</p>
 <p align="center">
   <img src="postsonde-conky.gif" alt="Postsonde Conky Demo" width="85%" />
 </p>
 
 ---
 
-<p align="center">✨🌙Islamic Terminal Suite 💻</p>
+<p align="center">✨**[🌙Islamic Terminal Suite 💻](https://github.com/postsonde/islamic-terminal-suite)**</p>
 <p align="center">
   <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
 </p>
@@ -50,7 +50,7 @@
 
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9&logoPosition=right)
- **[⚡term-⇄-link▸](https://github.com/postsonde/term-link/)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+ **[⚡term-⇄-link▸ 🔮](https://github.com/postsonde/term-link/)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B) — Smart Terminal URL Router & Omnibox
 
   ```bash
