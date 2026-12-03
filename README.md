@@ -128,7 +128,7 @@
   ```bash
   pipx install goabase-tui
   ```
-
+<br>
 ---
 <br><br>
 ### 🐚 DIRECTORY // BASH LAUNCHERS ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B) ![Shell](https://img.shields.io/badge/Shell-50FA7B) ![Bash](https://img.shields.io/badge/.bashrc-000000?logo=gnubash&logoColor=50FA7B)
@@ -143,7 +143,7 @@
 
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B) **[🖥️ 🤖 📊 conky-all-in-one-dracula-theme](https://github.com/postsonde/conky-all-in-one-dracula-theme)** 
  — Dual-widget Conky setup in Dracula colors
-
+<br>
 ---
 <br><br>
 ### 🎲🎲 DIRECTORY // GNU BACKGAMMON (╰•̀ω•́╯) ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
@@ -172,7 +172,7 @@
 
 
 
-
+<br>
 ---
 <br><br>
 ## 📄 License
