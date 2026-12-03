@@ -16,21 +16,21 @@
 
 <p align="center">Postsonde Conky Demo</p>
 <p align="center">
-  <img src="postsonde-conky.gif" alt="Postsonde Conky Demo" width="85%" />
+  <img src="postsonde-conky.gif" alt="🛰️ Postsonde 📡 Conky 📊 Demo" width="85%" />
 </p>
 
 ---
 
 <p align="center">⚡term-⇄-link▸ Demo</p>
 <p align="center">
-  <img src="term-link.gif" alt="⚡term-⇄-link▸ Demo" width="85%" />
+  <img src="term-link.gif" alt="⚡term-⇄-link ▸ 🔮 Demo" width="85%" />
 </p>
 
 ---
 
 <p align="center">Islamic Terminal Suite Demo</p>
 <p align="center">
-  <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
+  <img src="islamic-tui-suite.gif" alt="✨🌙Islamic Terminal Suite 💻 Demo" width="85%" />
 </p>
 
 ---
