@@ -35,31 +35,63 @@
 
 ---
 
-### 📂 DIRECTORY // TUIs & TERMINAL TOOLS ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) ![TUI](https://img.shields.io/badge/TUI-000000)![PyPI](https://img.shields.io/badge/PyPI-000000)
+### 📂 DIRECTORY // TUIs & TERMINAL TOOLS ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) ![TUI](https://img.shields.io/badge/TUI-000000) ![PyPI](https://img.shields.io/badge/PyPI-000000)
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[⚡term-⇄-link▸](https://github.com/postsonde/asma-tui/)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) — Smart Terminal URL Router & Omnibox (`$ bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/term-link/main/install.sh)`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[⚡term-⇄-link▸](https://github.com/postsonde/term-link/)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) — Smart Terminal URL Router & Omnibox
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[postsonde-conky](https://github.com/postsonde/postsonde-conky)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) — Interactive System Monitor & To-Do TUI Suite (`$ bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/main/postsonde-conky.sh)`)
+  ```bash
+  bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/term-link/main/install.sh)
+  ```
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[asma-tui](https://github.com/postsonde/asma-tui/)** [![PyPI](https://img.shields.io/pypi/v/asma-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/asma-tui/) — Learn the 99 Properties of Allah (`$ pipx install asma-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[postsonde-conky](https://github.com/postsonde/postsonde-conky)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) — Interactive System Monitor & To-Do TUI Suite
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[salah-tui](https://github.com/postsonde/salah-tui)** [![PyPI](https://img.shields.io/pypi/v/salah-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/salah-tui/) — Islamic prayer times & sun tracking (`$ pipx install salah-tui`)
+  ```bash
+  bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/postsonde-conky/main/postsonde-conky.sh)
+  ```
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[quran-tui](https://github.com/postsonde/quran-tui)** [![PyPI](https://img.shields.io/pypi/v/quran-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/quran-tui/) — Holy Quran study & translations (`$ pipx install quran-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[asma-tui](https://github.com/postsonde/asma-tui/)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) [![PyPI](https://img.shields.io/pypi/v/asma-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/asma-tui/) — Learn the 99 Properties of Allah
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[hijri-tui](https://github.com/postsonde/hijri-tui)** [![PyPI](https://img.shields.io/pypi/v/hijri-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/hijri-tui/) — Hijri calendar & lunar phases (`$ pipx install hijri-tui`)
+  ```bash
+  pipx install asma-tui
+  ```
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[zazen-tui](https://github.com/postsonde/zazen-tui)** [![PyPI](https://img.shields.io/pypi/v/zazen-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/zazen-tui/) — Minimalist Zazen meditation TUI (`$ pipx install zazen-tui`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[salah-tui](https://github.com/postsonde/salah-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) [![PyPI](https://img.shields.io/pypi/v/salah-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/salah-tui/) — Islamic prayer times & sun tracking
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[goabase-tui](https://github.com/postsonde/goabase-tui)** [![PyPI](https://img.shields.io/pypi/v/goabase-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/goabase-tui/) — Goa & Psytrance parties browser (`$ pipx install goabase-tui`)
+  ```bash
+  pipx install salah-tui
+  ```
+
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[quran-tui](https://github.com/postsonde/quran-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) [![PyPI](https://img.shields.io/pypi/v/quran-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/quran-tui/) — Holy Quran study & translations
+
+  ```bash
+  pipx install quran-tui
+  ```
+
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[hijri-tui](https://github.com/postsonde/hijri-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) [![PyPI](https://img.shields.io/pypi/v/hijri-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/hijri-tui/) — Hijri calendar & lunar phases
+
+  ```bash
+  pipx install hijri-tui
+  ```
+
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[zazen-tui](https://github.com/postsonde/zazen-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) [![PyPI](https://img.shields.io/pypi/v/zazen-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/zazen-tui/) — Minimalist Zazen meditation TUI
+
+  ```bash
+  pipx install zazen-tui
+  ```
+
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[goabase-tui](https://github.com/postsonde/goabase-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) [![PyPI](https://img.shields.io/pypi/v/goabase-tui?color=000000&logo=pypi&logoColor=white)](https://pypi.org/project/goabase-tui/) — Goa & Psytrance parties browser
+
+  ```bash
+  pipx install goabase-tui
+  ```
 
 ---
 
 ### 🐚 DIRECTORY // BASH LAUNCHERS ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white)
 
-* `L` ![Bash](https://img.shields.io/badge/.bashrc-000000) **[newsboat-banner](https://github.com/postsonde/newsboat-banner)** — ANSI Rainbow ASCII launcher for `newsboat`
+* `L` ![.bashrc](https://img.shields.io/badge/.bashrc-000000?logo=gnubash&logoColor=white) **[newsboat-banner](https://github.com/postsonde/newsboat-banner)** — ANSI Rainbow ASCII launcher for `newsboat`
 
-* `L` ![Bash](https://img.shields.io/badge/.bashrc-000000) **[ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** — Pastel ASCII launcher for `ytfzf`
+* `L` ![.bashrc](https://img.shields.io/badge/.bashrc-000000?logo=gnubash&logoColor=white) **[ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** — Pastel ASCII launcher for `ytfzf`
 
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) **[conky-all-in-one-dracula-theme](https://github.com/postsonde/conky-all-in-one-dracula-theme)** — Dual-widget Conky setup in Dracula colors
 
@@ -67,14 +99,22 @@
 
 ### 🎲 DIRECTORY // GNU BACKGAMMON ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[postsonde-gnubg-postgres](https://github.com/postsonde/postsonde-gnubg-postgres)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white) — Interactive PostgreSQL Setup & Management TUI for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000) (`$ bash <(curl -fsSL https://githubusercontent.com/postsonde/postsonde-gnubg-postgres/main/postsonde-gnubg-postgres.sh)`)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000) **[postsonde-gnubg-postgres](https://github.com/postsonde/postsonde-gnubg-postgres)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white) — Interactive PostgreSQL Setup & Management TUI for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
 
-* `L` ![Theme Bundle](https://img.shields.io/badge/Theme%20Bundle-000000)
- **[gnubg-3D-dark-theme-bundle](https://github.com/postsonde/gnubg-3D-dark-theme-bundle)**  — Modern color scheme 2D & 3D Dark Theme Bundle for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000) (`$ git clone https://github.com/postsonde/gnubg-3D-dark-theme-bundle.git)`)
+  ```bash
+  bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/postsonde-gnubg-postgres/main/postsonde-gnubg-postgres.sh)
+  ```
 
-* `L` ![3D%20Theme](https://img.shields.io/badge/3D%20Theme-000000) **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)**  —  Modern color scheme for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
+* `L` ![Theme Bundle](https://img.shields.io/badge/Theme%20Bundle-000000) **[gnubg-3D-dark-theme-bundle](https://github.com/postsonde/gnubg-3D-dark-theme-bundle)** — Modern color scheme 2D & 3D Dark Theme Bundle for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
 
-* `L` ![2D%20Theme](https://img.shields.io/badge/2D%20Theme-000000) **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)**  — Modern color scheme for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
+  ```bash
+  git clone https://github.com/postsonde/gnubg-3D-dark-theme-bundle.git
+  ```
+
+* `L` ![3D Theme](https://img.shields.io/badge/3D%20Theme-000000) **[GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)** — Modern color scheme for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
+
+* `L` ![2D Theme](https://img.shields.io/badge/2D%20Theme-000000) **[GNU-Backgammon-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-Dracula-Theme)** — Modern color scheme for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
+
 
 
 
