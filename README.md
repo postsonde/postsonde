@@ -61,8 +61,7 @@
 ---
 <br><br>
 
-### 📂 DIRECTORY // TUIs & TERMINAL TOOLS ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
-![Shell](https://img.shields.io/badge/Shell-50FA7B) ![PyPI](https://img.shields.io/badge/PyPI-1E40AF?logo=pypi&logoColor=FFD43B)
+### 📂 DIRECTORY // TUIs & TERMINAL TOOLS ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)![Shell](https://img.shields.io/badge/Shell-50FA7B) ![PyPI](https://img.shields.io/badge/PyPI-1E40AF?logo=pypi&logoColor=FFD43B)
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9&logoPosition=right) **[⚡term-⇄-link▸ 🔮](https://github.com/postsonde/term-link/)** — Smart Terminal URL Router, Dispatcher & Omnibox<br>![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B) ![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
