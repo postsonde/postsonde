@@ -22,6 +22,13 @@
 
 ---
 
+<p align="center">🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle</p>
+<p align="center">
+  <img src="preview-3d.gif" alt="GNU-Backgammon Beautiful Dark Theme Bundle Demo" width="85%" />
+</p>
+
+---
+
 <p align="center">🛰️ Postsonde· 📡 Conky 📊</p>
 <p align="center">
   <img src="postsonde-conky.gif" alt="Postsonde Conky Demo" width="85%" />
@@ -134,7 +141,7 @@
   ```
 <br>
 
-* `L` ![🎨 Theme Bundle](https://img.shields.io/badge/%F0%9F%8E%A8%20Theme%20Bundle-000000) **[🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle](https://github.com/postsonde/gnubg-3D-dark-theme-bundle)** — Modern color scheme 2D & 3D Dark Theme Bundle for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
+* `L` ![🎨 Theme Bundle](https://img.shields.io/badge/%F0%9F%8E%A8%20Theme%20Bundle-000000) **[🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle](https://github.com/postsonde/gnubg-3D-dark-theme-bundle)** — Modern color scheme beautiful 2D & 3D Dark Theme Bundle for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
 
   ```bash
   git clone https://github.com/postsonde/GNU-Backgammon-3D-Dark-Theme-Bundle.git
