@@ -27,7 +27,7 @@
 <hr />
 
 <p align="center">
-  <strong>🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle</strong>
+  <strong>🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle 🎨</strong>
 </p>
 <p align="center">
   <a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">
