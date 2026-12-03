@@ -16,7 +16,7 @@
 ---
 
 <p align="center">
-  <strong><a href="https://github.com/postsonde/term-link/">⚡term-⇄-link▸ 🔮</a></strong>
+  <strong>⚡term-⇄-link▸ 🔮</strong>
 </p>
 <p align="center">
   <a href="https://github.com/postsonde/term-link/">
@@ -27,7 +27,7 @@
 <hr />
 
 <p align="center">
-  <strong><a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle</a></strong>
+  <strong>🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle</strong>
 </p>
 <p align="center">
   <a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">
@@ -38,7 +38,7 @@
 <hr />
 
 <p align="center">
-  <strong><a href="https://github.com/postsonde/postsonde-conky">🛰️ postsonde· 📡 conky 📊</a></strong>
+  <strong>🛰️ postsonde· 📡 conky 📊</strong>
 </p>
 <p align="center">
   <a href="https://github.com/postsonde/postsonde-conky">
@@ -49,7 +49,7 @@
 <hr />
 
 <p align="center">
-  ✨ <strong><a href="https://github.com/postsonde/islamic-terminal-suite">🌙 Islamic Terminal Suite 💻</a></strong>
+  ✨ <strong>🌙 Islamic Terminal Suite 💻</strong>
 </p>
 <p align="center">
   <a href="https://github.com/postsonde/islamic-terminal-suite">
