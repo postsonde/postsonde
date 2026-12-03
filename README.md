@@ -201,4 +201,4 @@
 
 ---
 
-<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3  |Simulated Gemini/Web Hybrid</code></p>
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3  | Simulated Gemini/Web Hybrid</code></p>
