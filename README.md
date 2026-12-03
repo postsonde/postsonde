@@ -19,7 +19,9 @@
   <strong><a href="https://github.com/postsonde/term-link/">⚡term-⇄-link▸ 🔮</a></strong>
 </p>
 <p align="center">
-  <img src="term-link.gif" alt="⚡term-⇄-link▸ Demo" width="85%" />
+  <a href="https://github.com/postsonde/term-link/">
+    <img src="term-link.gif" alt="⚡term-⇄-link▸ Demo" width="85%" />
+  </a>
 </p>
 
 <hr />
@@ -28,7 +30,9 @@
   <strong><a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle</a></strong>
 </p>
 <p align="center">
-  <img src="preview-3d.gif" alt="GNU-Backgammon Beautiful Dark Theme Bundle Demo" width="85%" />
+  <a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">
+    <img src="preview-3d.gif" alt="GNU-Backgammon Beautiful Dark Theme Bundle Demo" width="85%" />
+  </a>
 </p>
 
 <hr />
@@ -37,7 +41,9 @@
   <strong><a href="https://github.com/postsonde/postsonde-conky">🛰️ postsonde· 📡 conky 📊</a></strong>
 </p>
 <p align="center">
-  <img src="postsonde-conky.gif" alt="Postsonde Conky Demo" width="85%" />
+  <a href="https://github.com/postsonde/postsonde-conky">
+    <img src="postsonde-conky.gif" alt="Postsonde Conky Demo" width="85%" />
+  </a>
 </p>
 
 <hr />
@@ -46,9 +52,10 @@
   ✨ <strong><a href="https://github.com/postsonde/islamic-terminal-suite">🌙 Islamic Terminal Suite 💻</a></strong>
 </p>
 <p align="center">
-  <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
+  <a href="https://github.com/postsonde/islamic-terminal-suite">
+    <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
+  </a>
 </p>
-
 
 
 ---
