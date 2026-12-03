@@ -12,34 +12,43 @@
 
 => The Environment: Built on MX Linux KDE, customized in Dracula dark mode. 🧛‍♂️
 
+
 ---
 
-<p align="center">**[⚡term-⇄-link▸ 🔮](https://github.com/postsonde/term-link/)**</p>
+<p align="center">
+  <strong><a href="https://github.com/postsonde/term-link/">⚡term-⇄-link▸ 🔮</a></strong>
+</p>
 <p align="center">
   <img src="term-link.gif" alt="⚡term-⇄-link▸ Demo" width="85%" />
 </p>
 
+<hr />
 
----
-
-<p align="center">**[🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle](https://github.com/postsonde/gnubg-3D-dark-theme-bundle)**</p>
+<p align="center">
+  <strong><a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle</a></strong>
+</p>
 <p align="center">
   <img src="preview-3d.gif" alt="GNU-Backgammon Beautiful Dark Theme Bundle Demo" width="85%" />
 </p>
 
----
+<hr />
 
-<p align="center">**[🛰️ postsonde· 📡 conky 📊](https://github.com/postsonde/postsonde-conky)**</p>
+<p align="center">
+  <strong><a href="https://github.com/postsonde/postsonde-conky">🛰️ postsonde· 📡 conky 📊</a></strong>
+</p>
 <p align="center">
   <img src="postsonde-conky.gif" alt="Postsonde Conky Demo" width="85%" />
 </p>
 
----
+<hr />
 
-<p align="center">✨**[🌙Islamic Terminal Suite 💻](https://github.com/postsonde/islamic-terminal-suite)**</p>
+<p align="center">
+  ✨ <strong><a href="https://github.com/postsonde/islamic-terminal-suite">🌙 Islamic Terminal Suite 💻</a></strong>
+</p>
 <p align="center">
   <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
 </p>
+
 
 
 ---
