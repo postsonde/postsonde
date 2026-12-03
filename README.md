@@ -59,7 +59,7 @@
 
 
 ---
-
+<br><br>
 ### 📂 DIRECTORY // TUIs & TERMINAL TOOLS ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B) ![PyPI](https://img.shields.io/badge/PyPI-1E40AF?logo=pypi&logoColor=FFD43B)
 
@@ -130,7 +130,7 @@
   ```
 
 ---
-
+<br><br>
 ### 🐚 DIRECTORY // BASH LAUNCHERS ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B) ![Shell](https://img.shields.io/badge/Shell-50FA7B) ![Bash](https://img.shields.io/badge/.bashrc-000000?logo=gnubash&logoColor=50FA7B)
 
 * `L` ![Bash](https://img.shields.io/badge/.bashrc-000000?logo=gnubash&logoColor=50FA7B) **[🌈 🚢 newsboat-banner](https://github.com/postsonde/newsboat-banner)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -145,7 +145,7 @@
  — Dual-widget Conky setup in Dracula colors
 
 ---
-
+<br><br>
 ### 🎲🎲 DIRECTORY // GNU BACKGAMMON (╰•̀ω•́╯) ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) **[🛰️postsonde-gnubg-postgres](https://github.com/postsonde/postsonde-gnubg-postgres)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -174,7 +174,7 @@
 
 
 ---
-
+<br><br>
 ## 📄 License
 
 * [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
