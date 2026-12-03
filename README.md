@@ -12,7 +12,7 @@
 
 => The Environment: Built on MX Linux KDE, customized in Dracula dark mode. 🧛‍♂️
 
-
+---
 ---
 
 <p align="center">
@@ -57,7 +57,7 @@
   </a>
 </p>
 
-
+---
 ---
 <br><br>
 ### 📂 DIRECTORY // TUIs & TERMINAL TOOLS ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -72,6 +72,8 @@
   ```bash
   bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/term-link/main/install.sh)
   ```
+
+---
 <br>
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) **[🛰️ postsonde· 📡 conky 📊](https://github.com/postsonde/postsonde-conky)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -80,6 +82,8 @@
   ```bash
   bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/postsonde-conky/main/postsonde-conky.sh)
   ```
+
+---
 <br>
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) **[✨🌙 📿 asma-tui](https://github.com/postsonde/asma-tui/)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -88,6 +92,8 @@
   ```bash
   pipx install asma-tui
   ```
+
+---
 <br>
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) **[✨🌙🕋 salah-tui](https://github.com/postsonde/salah-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -96,6 +102,8 @@
   ```bash
   pipx install salah-tui
   ```
+
+---
 <br>
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9&logoPosition=right) **[✨🌙 📜 quran-tui](https://github.com/postsonde/quran-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -104,6 +112,8 @@
   ```bash
   pipx install quran-tui
   ```
+
+---
 <br>
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9&logoPosition=right) **[✨🌙📍hijri-tui](https://github.com/postsonde/hijri-tui)**![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -112,6 +122,8 @@
   ```bash
   pipx install hijri-tui
   ```
+
+---
 <br>
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9&logoPosition=right) **[🌀 ⛩️zazen-tui](https://github.com/postsonde/zazen-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
@@ -120,7 +132,10 @@
   ```bash
   pipx install zazen-tui
   ```
+
+---
 <br>
+
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9&logoPosition=right) **[🌀 🪩 goabase-tui](https://github.com/postsonde/goabase-tui)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/goabase-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/goabase-tui/) — Goa & Psytrance parties browser
@@ -128,9 +143,11 @@
   ```bash
   pipx install goabase-tui
   ```
+
+---
 <br>
 
-
+---
 ---
 
 <br><br>
@@ -150,6 +167,7 @@
 <br>
 
 
+---
 ---
 
 <br><br>
