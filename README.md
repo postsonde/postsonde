@@ -155,15 +155,20 @@
 
 * `L` ![Bash](https://img.shields.io/badge/.bashrc-000000?logo=gnubash&logoColor=50FA7B) **[🌈 🚢 newsboat-banner](https://github.com/postsonde/newsboat-banner)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B) — ANSI Rainbow ASCII launcher for `newsboat`
+
+---
 <br>
 
 * `L` ![Bash](https://img.shields.io/badge/.bashrc-000000?logo=gnubash&logoColor=50FA7B) **[🌸 ▶️ ytfzf-banner](https://github.com/postsonde/ytfzf-banner)** ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B) — Pastel ASCII launcher for `ytfzf`
+
+---
 <br>
 
 * `L` ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B) **[🖥️ 🤖 📊 conky-all-in-one-dracula-theme](https://github.com/postsonde/conky-all-in-one-dracula-theme)** 
  — Dual-widget Conky setup in Dracula colors
  
+---
 <br>
 
 
@@ -181,6 +186,8 @@
   ```bash
   bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/postsonde-gnubg-postgres/main/postsonde-gnubg-postgres.sh)
   ```
+
+---  
 <br>
 
 * `L` ![🎨 Theme Bundle](https://img.shields.io/badge/%F0%9F%8E%A8%20Theme%20Bundle-000000) **[🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle](https://github.com/postsonde/gnubg-3D-dark-theme-bundle)** — Modern color scheme beautiful 2D & 3D Dark Theme Bundle for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
@@ -188,9 +195,13 @@
   ```bash
   git clone https://github.com/postsonde/GNU-Backgammon-3D-Dark-Theme-Bundle.git
   ```
+
+---
 <br>
 
 * `L` ![🎨 3D Theme](https://img.shields.io/badge/%F0%9F%8E%A8%203D%20Theme-000000) **[🎲🎲 GNU-Backgammon-3D-Dracula-Theme](https://github.com/postsonde/GNU-BACKGAMMON-3D-Dracula-Theme)** — Modern color scheme for ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
+
+---
 <br>
 
 * `L` ![🎨 2D Theme](https://img.shields.io/badge/%F0%9F%8E%A8%202D%20Theme-000000)
