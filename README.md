@@ -27,6 +27,17 @@
 <hr />
 
 <p align="center">
+  <strong>🛰️ postsonde· 🌈 neon-terminal 🎨</strong>
+</p>
+<p align="center">
+  <a href="https://github.com/postsonde/neon-terminal/">
+    <img src="neon-terminal-suite.gif" alt="🛰️ postsonde· 🌈 neon-terminal 🎨 Demo" width="85%" />
+  </a>
+</p>
+
+<hr />
+
+<p align="center">
   <strong>🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle 🎨</strong>
 </p>
 <p align="center">
@@ -70,6 +81,15 @@
   ```
 
 ---
+<br>
+
+- L![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) [**🛰️ postsonde· 🌈 neon-terminal 🎨**](https://github.com/postsonde/neon-terminal) — Interactive 256-Color Terminal & System Shell Theming TUI Suite (18 Themes)![Bash]![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)![Shell](https://img.shields.io/badge/Shell-50FA7B) 
+	```bash
+	bash <( curl -fsSL https://raw.githubusercontent.com/postsonde/neon-terminal/main/neon-terminal.sh)
+ 	```
+
+
+ ---
 <br>
 
 * `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) **[🛰️ postsonde· 📡 conky 📊](https://github.com/postsonde/postsonde-conky)** — Interactive System Monitor & To-Do TUI Suite<br>![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)![Shell](https://img.shields.io/badge/Shell-50FA7B)
