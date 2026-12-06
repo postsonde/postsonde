@@ -38,6 +38,17 @@
 <hr />
 
 <p align="center">
+  <strong>🛰️ postsonde· 🌈 neon-terminal 🎨 // man pages, info etc. Demo</strong>
+</p>
+<p align="center">
+  <a href="https://github.com/postsonde/neon-terminal/">
+    <img src="manpage.gif" alt="🛰️ postsonde· 🌈 neon-terminal 🎨 Demo" width="85%" />
+  </a>
+</p>
+
+<hr />
+
+<p align="center">
   <strong>🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle 🎨</strong>
 </p>
 <p align="center">
