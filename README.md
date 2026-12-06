@@ -49,17 +49,6 @@
 <hr />
 
 <p align="center">
-  <strong>🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle 🎨</strong>
-</p>
-<p align="center">
-  <a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">
-    <img src="preview-3d.gif" alt="GNU-Backgammon Beautiful Dark Theme Bundle Demo" width="85%" />
-  </a>
-</p>
-
-<hr />
-
-<p align="center">
   <strong>🛰️ postsonde· 📡 conky 📊</strong>
 </p>
 <p align="center">
@@ -76,6 +65,17 @@
 <p align="center">
   <a href="https://github.com/postsonde/islamic-terminal-suite">
     <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
+  </a>
+</p>
+
+<hr />
+
+<p align="center">
+  <strong>🎲🎲 GNU-Backgammon-3D-Dark-Theme-Bundle 🎨</strong>
+</p>
+<p align="center">
+  <a href="https://github.com/postsonde/gnubg-3D-dark-theme-bundle">
+    <img src="preview-3d.gif" alt="GNU-Backgammon Beautiful Dark Theme Bundle Demo" width="85%" />
   </a>
 </p>
 
