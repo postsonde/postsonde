@@ -204,7 +204,7 @@
 ---
 <br>
 
-* `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) **[gnubg-neon](https://github.com/postsonde/gnubg-neon)** — ╰•̀ω•́╯ The First Interactive 256-Color Neon Theme 🌈🎨  TUI for GNU Backgammon<br>![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)![Shell](https://img.shields.io/badge/Shell-50FA7B) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=BD93F9) ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
+* `L` ![TUI](https://img.shields.io/badge/TUI-000000?logo=gnubash&logoColor=BD93F9) **[🎲🎲 GNU Backgammon TERMINAL](https://github.com/postsonde/gnubg-neon)** — ╰•̀ω•́╯ The First Interactive 256-Color Neon Theme 🌈🎨  TUI for GNU Backgammon<br>![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)![Shell](https://img.shields.io/badge/Shell-50FA7B) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=BD93F9) ![GNU Backgammon 🎲](https://img.shields.io/badge/GNU%20Backgammon%20%F0%9F%8E%B2-000000)
 
   ```bash
   bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/gnubg-neon/main/gnubg-neon.sh)
