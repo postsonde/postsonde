@@ -79,6 +79,17 @@
   </a>
 </p>
 
+<hr />
+
+<p align="center">
+  <strong>🎲🎲 GNU-Backgammon Neon Terminal 🎨</strong>
+</p>
+<p align="center">
+  <a href="https://github.com/postsonde/gnubg-neon/tree/main">
+    <img src="gnubg-neon-game.gif" alt="GNU-Backgammon Neon Terminal Demo" width="85%" />
+  </a>
+</p>
+
 ---
 ---
 <br><br>
