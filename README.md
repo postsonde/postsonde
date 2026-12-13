@@ -38,7 +38,7 @@
 <hr />
 
 <p align="center">
-  <strong>🛰️ postsonde· 🌈 neon-terminal 🎨 // man pages, info etc. Demo</strong>
+  <strong>🛰️ postsonde· 🌈 neon-terminal 🎨 // man pages, info, nano etc. Demo</strong>
 </p>
 <p align="center">
   <a href="https://github.com/postsonde/neon-terminal/">
